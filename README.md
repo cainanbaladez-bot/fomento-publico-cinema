@@ -53,6 +53,11 @@ cada arquivo. Em resumo:
 - 8 gráficos congelados, em `insumos/graficos_congelados.json`: 4 sem script (números montados fora do
   RIDAB) e 4 editados à mão no texto publicado. A lista está em `referencia/graficos_por_estudo.csv`.
 
+## Medição de acesso
+
+As páginas contam visitas com o GoatCounter, sem cookie e sem dado pessoal: página aberta, seção lida,
+gráfico visto, link clicado e chegada ao fim do texto.
+
 ## Licença
 
 Código sob MIT (`LICENSE`). Dados derivados e textos sob CC BY 4.0. Os dados de origem seguem as licenças
