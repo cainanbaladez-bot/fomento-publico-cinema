@@ -1,16 +1,16 @@
-# O fomento, por perguntas
+# Análise do fomento público baseada em evidências
 
-Estudos sobre o fomento público ao cinema brasileiro (FSA e renúncia fiscal), feitos com os dados abertos
-do [RIDAB](https://riabr-dados.github.io/riab/). Cada estudo é uma página:
+Estudos sobre o FSA e a renúncia fiscal no cinema brasileiro, com os dados abertos do
+[RIDAB](https://riabr-dados.github.io/riab/). Páginas em https://cainanbaladez-bot.github.io/fomento-publico-cinema/
 
-| Estudo | Página |
+| | Estudo |
 |---|---|
-| 01 · Premissas e método | [site/01-premissas-e-metodo](https://cainanbaladez-bot.github.io/fomento-publico-cinema/01-premissas-e-metodo/) |
-| 02 · Quem escolhe melhor? | [site/02-quem-escolhe-melhor](https://cainanbaladez-bot.github.io/fomento-publico-cinema/02-quem-escolhe-melhor/) |
-| 03 · Quem financia o risco? | [site/03-quem-financia-o-risco](https://cainanbaladez-bot.github.io/fomento-publico-cinema/03-quem-financia-o-risco/) |
-| 05 · Sustentabilidade das produtoras | [site/05-sustentabilidade-das-produtoras](https://cainanbaladez-bot.github.io/fomento-publico-cinema/05-sustentabilidade-das-produtoras/) |
-| Anexo · Perfis das produtoras | [site/04-perfis-das-produtoras](https://cainanbaladez-bot.github.io/fomento-publico-cinema/04-perfis-das-produtoras/) |
-| 06 · Raça no audiovisual | [site/06-raca-no-audiovisual](https://cainanbaladez-bot.github.io/fomento-publico-cinema/06-raca-no-audiovisual/) |
+| 1 | [Avaliação dos critérios de seleção do FSA](https://cainanbaladez-bot.github.io/fomento-publico-cinema/02-quem-escolhe-melhor/) |
+| 2 | [Quem financia o risco e quem fica com o lucro do cinema nacional?](https://cainanbaladez-bot.github.io/fomento-publico-cinema/03-quem-financia-o-risco/) |
+| 3 | [Sustentabilidade das produtoras e capacidade de financiamento do FSA](https://cainanbaladez-bot.github.io/fomento-publico-cinema/05-sustentabilidade-das-produtoras/) |
+| 4 | [O que a política afirmativa mudou no cinema, e até onde ela chega?](https://cainanbaladez-bot.github.io/fomento-publico-cinema/06-raca-no-audiovisual/) |
+| Anexo | [Premissas e método](https://cainanbaladez-bot.github.io/fomento-publico-cinema/01-premissas-e-metodo/) |
+| Anexo | [Perfis das produtoras de cinema](https://cainanbaladez-bot.github.io/fomento-publico-cinema/04-perfis-das-produtoras/) |
 
 Os recortes mudam de estudo para estudo e estão declarados em cada um: o núcleo de retorno e seleção é
 2014–2023, a carteira das produtoras vai de 1996 a 2024 e o estudo de raça usa as séries da RAIS e da PNAD.
