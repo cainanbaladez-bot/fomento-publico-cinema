@@ -1,0 +1,5 @@
+data/ridab_cleaned/
+__pycache__/
+*.pyc
+.venv/
+.env*

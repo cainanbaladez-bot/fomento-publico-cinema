@@ -1,0 +1,61 @@
+serie,x,y,customdata
+economia formal,2010,0,
+economia formal,2011,0,
+economia formal,2012,0,
+economia formal,2013,0,
+economia formal,2014,0,
+economia formal,2015,0,
+economia formal,2016,0,
+economia formal,2017,0,
+economia formal,2018,0,
+economia formal,2019,0,
+economia formal,2020,0,
+economia formal,2021,0,
+economia formal,2022,0,
+economia formal,2023,0,
+economia formal,2024,0,
+salas de cinema,2010,6.1,"[42.1, 36.0]"
+salas de cinema,2011,1.9,"[39.0, 37.2]"
+salas de cinema,2012,7.5,"[45.6, 38.1]"
+salas de cinema,2013,11.7,"[50.9, 39.2]"
+salas de cinema,2014,11.9,"[52.5, 40.6]"
+salas de cinema,2015,8.7,"[50.0, 41.3]"
+salas de cinema,2016,10.5,"[52.2, 41.7]"
+salas de cinema,2017,10.0,"[52.5, 42.5]"
+salas de cinema,2018,8.2,"[52.0, 43.9]"
+salas de cinema,2019,9.2,"[54.0, 44.8]"
+salas de cinema,2020,8.0,"[53.8, 45.8]"
+salas de cinema,2021,8.0,"[54.8, 46.8]"
+salas de cinema,2022,10.1,"[58.0, 47.9]"
+salas de cinema,2023,9.6,"[59.1, 49.5]"
+salas de cinema,2024,8.2,"[59.6, 51.4]"
+audiovisual inteiro,2010,-5.7,"[30.4, 36.0]"
+audiovisual inteiro,2011,-5.8,"[31.4, 37.2]"
+audiovisual inteiro,2012,-5.8,"[32.3, 38.1]"
+audiovisual inteiro,2013,-6.0,"[33.2, 39.2]"
+audiovisual inteiro,2014,-6.3,"[34.3, 40.6]"
+audiovisual inteiro,2015,-6.1,"[35.2, 41.3]"
+audiovisual inteiro,2016,-5.5,"[36.2, 41.7]"
+audiovisual inteiro,2017,-6.2,"[36.3, 42.5]"
+audiovisual inteiro,2018,-6.3,"[37.5, 43.9]"
+audiovisual inteiro,2019,-4.6,"[40.2, 44.8]"
+audiovisual inteiro,2020,-6.1,"[39.6, 45.8]"
+audiovisual inteiro,2021,-7.3,"[39.5, 46.8]"
+audiovisual inteiro,2022,-6.9,"[41.0, 47.9]"
+audiovisual inteiro,2023,-6.7,"[42.8, 49.5]"
+audiovisual inteiro,2024,-7.3,"[44.0, 51.4]"
+"produção de cinema, vídeo e TV",2010,-13.0,"[23.1, 36.0]"
+"produção de cinema, vídeo e TV",2011,-11.2,"[25.9, 37.2]"
+"produção de cinema, vídeo e TV",2012,-11.5,"[26.6, 38.1]"
+"produção de cinema, vídeo e TV",2013,-13.2,"[26.0, 39.2]"
+"produção de cinema, vídeo e TV",2014,-15.6,"[25.0, 40.6]"
+"produção de cinema, vídeo e TV",2015,-15.0,"[26.3, 41.3]"
+"produção de cinema, vídeo e TV",2016,-14.7,"[27.0, 41.7]"
+"produção de cinema, vídeo e TV",2017,-15.5,"[27.0, 42.5]"
+"produção de cinema, vídeo e TV",2018,-15.3,"[28.5, 43.9]"
+"produção de cinema, vídeo e TV",2019,-13.2,"[31.6, 44.8]"
+"produção de cinema, vídeo e TV",2020,-12.1,"[33.7, 45.8]"
+"produção de cinema, vídeo e TV",2021,-12.1,"[34.7, 46.8]"
+"produção de cinema, vídeo e TV",2022,-11.2,"[36.7, 47.9]"
+"produção de cinema, vídeo e TV",2023,-11.7,"[37.8, 49.5]"
+"produção de cinema, vídeo e TV",2024,-12.7,"[38.7, 51.4]"

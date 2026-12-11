@@ -1,0 +1,8 @@
+serie,origem,destino,valor
+série 1,"<b>864 filmes lançados</b><br>R$ 2,66 bilhões",<b>FSA puro</b><br>235 filmes · R$ 332 milhões,332.2515973789997
+série 1,"<b>864 filmes lançados</b><br>R$ 2,66 bilhões","<b>Misto FSA+Renúncia</b><br>335 filmes · R$ 1,58 bilhão",1578.5292834938937
+série 1,"<b>864 filmes lançados</b><br>R$ 2,66 bilhões",<b>Renúncia pura</b><br>294 filmes · R$ 750 milhões,749.9840256500001
+série 1,<b>FSA puro</b><br>235 filmes · R$ 332 milhões,"<b>FSA</b><br>R$ 1,06 bilhão",332.2515973789997
+série 1,"<b>Misto FSA+Renúncia</b><br>335 filmes · R$ 1,58 bilhão","<b>FSA</b><br>R$ 1,06 bilhão",729.8380130738934
+série 1,"<b>Misto FSA+Renúncia</b><br>335 filmes · R$ 1,58 bilhão","<b>Renúncia fiscal</b><br>R$ 1,60 bilhão",848.69127042
+série 1,<b>Renúncia pura</b><br>294 filmes · R$ 750 milhões,"<b>Renúncia fiscal</b><br>R$ 1,60 bilhão",749.9840256500001

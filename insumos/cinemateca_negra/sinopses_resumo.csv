@@ -1,0 +1,14 @@
+﻿grupo,edital,projetos,com_salic,sinopse_real,A,B,pct_A,pct_A_ou_B
+controle,Produção Cinema 2022,32,32,32,1,0,3.1,3.1
+controle,Produção Cinema 2023,15,15,15,1,0,6.7,6.7
+controle,Produção TV-VOD 2022,43,38,38,2,3,5.3,13.2
+controle,Produção TV-VOD 2023,17,17,17,0,1,0.0,5.9
+tratamento,Cinema Novos Realizadores 2022,59,53,53,8,3,15.1,20.8
+tratamento,Produção para cinema 2018 (Mod. A e B),38,38,36,1,1,2.8,5.6
+tratamento,Seletivo Cinema 2024,55,55,55,10,0,18.2,18.2
+tratamento,Seletivo TV VOD 2024,52,52,52,5,4,9.6,17.3
+tratamento,TV-VOD Novos Realizadores 2022,18,17,17,3,0,17.6,17.6
+tratamento_sav,SAV 04/2018 Documentário Afro e Indígena,10,10,2,1,1,50.0,100.0
+tratamento_sav,SAV/MinC/FSA 01 Ruth de Souza,5,5,1,0,0,0.0,0.0
+controle,TOTAL,107,102,102,4,4,3.9,7.8
+tratamento,TOTAL,222,215,213,27,8,12.7,16.4

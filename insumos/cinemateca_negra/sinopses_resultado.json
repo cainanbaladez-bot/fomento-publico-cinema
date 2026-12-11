@@ -1,0 +1,30 @@
+{
+  "A": {
+    "tratamento": [
+      27,
+      213,
+      12.7
+    ],
+    "controle": [
+      4,
+      102,
+      3.9
+    ],
+    "odds_ratio": 3.56,
+    "p_fisher": 0.015
+  },
+  "A_ou_B": {
+    "tratamento": [
+      35,
+      213,
+      16.4
+    ],
+    "controle": [
+      8,
+      102,
+      7.8
+    ],
+    "odds_ratio": 2.31,
+    "p_fisher": 0.052
+  }
+}

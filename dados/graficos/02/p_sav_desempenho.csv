@@ -1,0 +1,19 @@
+serie,x,y,text
+série 1,0.05743843871275969,Automático<br><span style='font-size:9.5px'>39 filmes · R$ 161 mi</span>,"0,06"
+série 1,0.0960743516178104,Bilheteria · Distribuidora<br><span style='font-size:9.5px'>105 filmes · R$ 591 mi</span>,"0,10"
+série 1,0.084504452646221,Bilheteria · Produtora<br><span style='font-size:9.5px'>98 filmes · R$ 440 mi</span>,"0,08"
+série 1,0.0627840386662331,Festivais · Pontuação<br><span style='font-size:9.5px'>71 filmes · R$ 175 mi</span>,"0,06"
+série 1,0.09975561437065891,Arranjos Regionais<br><span style='font-size:9.5px'>89 filmes · R$ 166 mi</span>,"0,10"
+série 1,0.09558741007622702,SAV/MinC<br><span style='font-size:9.5px'>33 filmes · R$ 71 mi</span>,"0,10"
+série 2,2.522051282051282,Automático<br><span style='font-size:9.5px'>39 filmes · R$ 161 mi</span>,"2,52"
+série 2,3.982761904761904,Bilheteria · Distribuidora<br><span style='font-size:9.5px'>105 filmes · R$ 591 mi</span>,"3,98"
+série 2,2.196530612244898,Bilheteria · Produtora<br><span style='font-size:9.5px'>98 filmes · R$ 440 mi</span>,"2,20"
+série 2,3.9732394366197177,Festivais · Pontuação<br><span style='font-size:9.5px'>71 filmes · R$ 175 mi</span>,"3,97"
+série 2,1.1432584269662922,Arranjos Regionais<br><span style='font-size:9.5px'>89 filmes · R$ 166 mi</span>,"1,14"
+série 2,3.0293939393939393,SAV/MinC<br><span style='font-size:9.5px'>33 filmes · R$ 71 mi</span>,"3,03"
+série 3,0.20512820512820512,Automático<br><span style='font-size:9.5px'>39 filmes · R$ 161 mi</span>,21%
+série 3,0.2761904761904762,Bilheteria · Distribuidora<br><span style='font-size:9.5px'>105 filmes · R$ 591 mi</span>,28%
+série 3,0.25510204081632654,Bilheteria · Produtora<br><span style='font-size:9.5px'>98 filmes · R$ 440 mi</span>,26%
+série 3,0.38028169014084506,Festivais · Pontuação<br><span style='font-size:9.5px'>71 filmes · R$ 175 mi</span>,38%
+série 3,0.449438202247191,Arranjos Regionais<br><span style='font-size:9.5px'>89 filmes · R$ 166 mi</span>,45%
+série 3,0.5151515151515151,SAV/MinC<br><span style='font-size:9.5px'>33 filmes · R$ 71 mi</span>,52%

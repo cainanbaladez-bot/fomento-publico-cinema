@@ -1,0 +1,256 @@
+{
+ "principal": {
+  "diretor": {
+   "funcao": "diretor",
+   "tratamento": {
+    "editais": 6,
+    "inscritos": 3665,
+    "contratados": 285,
+    "negros_inscritos": 776,
+    "negros_contratados": 75,
+    "pct_negros_inscritos": 21.173260572987722,
+    "pct_negros_contratados": 26.31578947368421,
+    "taxa_selecao_negros": 9.664948453608247,
+    "taxa_selecao_brancos": 7.185840707964601,
+    "OR": 1.3819104305601428,
+    "OR_lo": 1.046880344106638,
+    "OR_hi": 1.8241592258765293,
+    "se_log": 0.14165932191175126
+   },
+   "controle": {
+    "editais": 8,
+    "inscritos": 1775,
+    "contratados": 193,
+    "negros_inscritos": 284,
+    "negros_contratados": 28,
+    "pct_negros_inscritos": 16.0,
+    "pct_negros_contratados": 14.507772020725389,
+    "taxa_selecao_negros": 9.859154929577464,
+    "taxa_selecao_brancos": 11.17927743694615,
+    "OR": 0.8689977134146342,
+    "OR_lo": 0.569497566862385,
+    "OR_hi": 1.3260057107537055,
+    "se_log": 0.2156050936278194
+   },
+   "razao_OR": 1.5902348294221311,
+   "razao_lo": 0.959103567910574,
+   "razao_hi": 2.636677515668487,
+   "p_wald": 0.0721547081402627,
+   "MH_tratamento": {
+    "MH_OR": 1.4424112026397657,
+    "MH_lo": 1.0880625398533024,
+    "MH_hi": 1.9121603780065848,
+    "MH_p": 0.010521684408647314,
+    "estratos": 6
+   },
+   "MH_controle": {
+    "MH_OR": 0.8417785007298929,
+    "MH_lo": 0.5416287962358788,
+    "MH_hi": 1.308259548265369,
+    "MH_p": 0.4449274212269574,
+    "estratos": 8
+   },
+   "permutacao": {
+    "dif_logOR_real": 0.4638816967872901,
+    "n_permutacoes": 3003,
+    "p_unilateral": 0.0695970695970696,
+    "p_bilateral": 0.15717615717615718
+   },
+   "negros_contratados_reais": 75,
+   "negros_contratados_contrafactual": 52.82627245592139
+  },
+  "roteirista": {
+   "funcao": "roteirista",
+   "tratamento": {
+    "editais": 6,
+    "inscritos": 3665,
+    "contratados": 285,
+    "negros_inscritos": 780,
+    "negros_contratados": 78,
+    "pct_negros_inscritos": 21.282401091405184,
+    "pct_negros_contratados": 27.36842105263158,
+    "taxa_selecao_negros": 10.0,
+    "taxa_selecao_brancos": 7.190931633014523,
+    "OR": 1.4340448823207443,
+    "OR_lo": 1.0902746374345489,
+    "OR_hi": 1.8862079827421208,
+    "se_log": 0.13983133414478838
+   },
+   "controle": {
+    "editais": 8,
+    "inscritos": 1775,
+    "contratados": 193,
+    "negros_inscritos": 326,
+    "negros_contratados": 38,
+    "pct_negros_inscritos": 18.366197183098592,
+    "pct_negros_contratados": 19.689119170984455,
+    "taxa_selecao_negros": 11.656441717791411,
+    "taxa_selecao_brancos": 10.774647887323944,
+    "OR": 1.0926379811183733,
+    "OR_lo": 0.7490159455227721,
+    "OR_hi": 1.5939016584609391,
+    "se_log": 0.19264793118785595
+   },
+   "razao_OR": 1.312461132691839,
+   "razao_lo": 0.8231090447829581,
+   "razao_hi": 2.0927412178795306,
+   "p_wald": 0.25335754032983737,
+   "MH_tratamento": {
+    "MH_OR": 1.5069537975453238,
+    "MH_lo": 1.139967134617441,
+    "MH_hi": 1.9920835250205369,
+    "MH_p": 0.003796004993029012,
+    "estratos": 6
+   },
+   "MH_controle": {
+    "MH_OR": 1.1104893398700875,
+    "MH_lo": 0.7458116948763855,
+    "MH_hi": 1.653482484167129,
+    "MH_p": 0.6049984147963323,
+    "estratos": 8
+   },
+   "permutacao": {
+    "dif_logOR_real": 0.27190410185799235,
+    "n_permutacoes": 3003,
+    "p_unilateral": 0.24442224442224442,
+    "p_bilateral": 0.48684648684648685
+   },
+   "negros_contratados_reais": 78,
+   "negros_contratados_contrafactual": 63.02722800471783
+  }
+ },
+ "variante_com_sav": {
+  "diretor": {
+   "funcao": "diretor",
+   "tratamento": {
+    "editais": 8,
+    "inscritos": 3693,
+    "contratados": 313,
+    "negros_inscritos": 790,
+    "negros_contratados": 89,
+    "pct_negros_inscritos": 21.391822366639587,
+    "pct_negros_contratados": 28.43450479233227,
+    "taxa_selecao_negros": 11.265822784810126,
+    "taxa_selecao_brancos": 7.578427916813536,
+    "OR": 1.5483395813289984,
+    "OR_lo": 1.1929850602567424,
+    "OR_hi": 2.0095435718148247,
+    "se_log": 0.13302270341433095
+   },
+   "controle": {
+    "editais": 8,
+    "inscritos": 1775,
+    "contratados": 193,
+    "negros_inscritos": 284,
+    "negros_contratados": 28,
+    "pct_negros_inscritos": 16.0,
+    "pct_negros_contratados": 14.507772020725389,
+    "taxa_selecao_negros": 9.859154929577464,
+    "taxa_selecao_brancos": 11.17927743694615,
+    "OR": 0.8689977134146342,
+    "OR_lo": 0.569497566862385,
+    "OR_hi": 1.3260057107537055,
+    "se_log": 0.2156050936278194
+   },
+   "razao_OR": 1.781753343452381,
+   "razao_lo": 1.084429094718961,
+   "razao_hi": 2.9274804524923543,
+   "p_wald": 0.022611148399364733,
+   "MH_tratamento": {
+    "MH_OR": 1.4424112026397657,
+    "MH_lo": 1.0880625398533024,
+    "MH_hi": 1.9121603780065848,
+    "MH_p": 0.010521684408647314,
+    "estratos": 6
+   },
+   "MH_controle": {
+    "MH_OR": 0.8417785007298929,
+    "MH_lo": 0.5416287962358788,
+    "MH_hi": 1.308259548265369,
+    "MH_p": 0.4449274212269574,
+    "estratos": 8
+   },
+   "permutacao": {
+    "dif_logOR_real": 0.5775979038972439,
+    "n_permutacoes": 12870,
+    "p_unilateral": 0.02501942501942502,
+    "p_bilateral": 0.05003885003885004
+   },
+   "negros_contratados_reais": 89,
+   "negros_contratados_contrafactual": 66.82627245592138
+  },
+  "roteirista": {
+   "funcao": "roteirista",
+   "tratamento": {
+    "editais": 8,
+    "inscritos": 3693,
+    "contratados": 313,
+    "negros_inscritos": 793,
+    "negros_contratados": 91,
+    "pct_negros_inscritos": 21.4730571351205,
+    "pct_negros_contratados": 29.073482428115017,
+    "taxa_selecao_negros": 11.475409836065573,
+    "taxa_selecao_brancos": 7.681465821000705,
+    "OR": 1.5579340808698607,
+    "OR_lo": 1.2031583502139085,
+    "OR_hi": 2.0173226574077265,
+    "se_log": 0.131842131984158
+   },
+   "controle": {
+    "editais": 8,
+    "inscritos": 1775,
+    "contratados": 193,
+    "negros_inscritos": 326,
+    "negros_contratados": 38,
+    "pct_negros_inscritos": 18.366197183098592,
+    "pct_negros_contratados": 19.689119170984455,
+    "taxa_selecao_negros": 11.656441717791411,
+    "taxa_selecao_brancos": 10.774647887323944,
+    "OR": 1.0926379811183733,
+    "OR_lo": 0.7490159455227721,
+    "OR_hi": 1.5939016584609391,
+    "se_log": 0.19264793118785595
+   },
+   "razao_OR": 1.4258465363571127,
+   "razao_lo": 0.9023233648062646,
+   "razao_hi": 2.2531150411671796,
+   "p_wald": 0.12858362379361976,
+   "MH_tratamento": {
+    "MH_OR": 1.5069537975453238,
+    "MH_lo": 1.139967134617441,
+    "MH_hi": 1.9920835250205369,
+    "MH_p": 0.003796004993029012,
+    "estratos": 6
+   },
+   "MH_controle": {
+    "MH_OR": 1.1104893398700875,
+    "MH_lo": 0.7458116948763855,
+    "MH_hi": 1.653482484167129,
+    "MH_p": 0.6049984147963323,
+    "estratos": 8
+   },
+   "permutacao": {
+    "dif_logOR_real": 0.35476569793794904,
+    "n_permutacoes": 12870,
+    "p_unilateral": 0.16495726495726495,
+    "p_bilateral": 0.3299145299145299
+   },
+   "negros_contratados_reais": 91,
+   "negros_contratados_contrafactual": 76.02722800471783
+  }
+ },
+ "oca_tabela27_negros_pct": {
+  "contratados": {
+   "direcao_principal": 11.4,
+   "roteiro_principal": 8.7
+  },
+  "inscritos": {
+   "direcao_principal": 13.8,
+   "roteiro_principal": 12.7
+  },
+  "selecionados": {
+   "direcao_principal": 11.7,
+   "roteiro_principal": 10.1
+  }
+ }
+}

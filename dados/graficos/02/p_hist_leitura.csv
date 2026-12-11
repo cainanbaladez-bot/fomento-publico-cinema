@@ -1,0 +1,9 @@
+serie,x,y,text,customdata
+sem histórico em festival,"PRODECINE 02<br>bilheteria, leitura 30%<br>100 filmes",23,23%,39%
+sem histórico em festival,"PRODECINE 01<br>bilheteria, leitura 35%<br>96 filmes",16,16%,36%
+sem histórico em festival,"PRODECINE 05<br>festival, leitura 65%<br>60 filmes",42,42%,37%
+sem histórico em festival,Concurso 2018<br>leitura 25 ou 65%<br>11 filmes,0,0%,36%
+com histórico em festival,"PRODECINE 02<br>bilheteria, leitura 30%<br>100 filmes",44,44%,39%
+com histórico em festival,"PRODECINE 01<br>bilheteria, leitura 35%<br>96 filmes",46,46%,36%
+com histórico em festival,"PRODECINE 05<br>festival, leitura 65%<br>60 filmes",50,50%,37%
+com histórico em festival,Concurso 2018<br>leitura 25 ou 65%<br>11 filmes,75,75%,36%

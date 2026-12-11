@@ -1,0 +1,19 @@
+serie,x,y,customdata
+grupo com 1 obra,"terço mais barato<br>mediana R$ 0,5 mi",0.2362741122468389,"0,24"
+grupo com 1 obra,"terço do meio<br>mediana R$ 1,9 mi",0.06895942036639383,"0,07"
+grupo com 1 obra,"terço mais caro<br>mediana R$ 6,2 mi",0.08234151616177193,"0,08"
+grupo com 1 obra,"terço mais barato<br>mediana R$ 0,5 mi",11.678832116788321,12%
+grupo com 1 obra,"terço do meio<br>mediana R$ 1,9 mi",19.642857142857142,20%
+grupo com 1 obra,"terço mais caro<br>mediana R$ 6,2 mi",28.125,28%
+grupo com 2 a 4,"terço mais barato<br>mediana R$ 0,5 mi",0.37080053840935645,"0,37"
+grupo com 2 a 4,"terço do meio<br>mediana R$ 1,9 mi",0.06881428011054432,"0,07"
+grupo com 2 a 4,"terço mais caro<br>mediana R$ 6,2 mi",0.08374972871767926,"0,08"
+grupo com 2 a 4,"terço mais barato<br>mediana R$ 0,5 mi",31.132075471698112,31%
+grupo com 2 a 4,"terço do meio<br>mediana R$ 1,9 mi",37.38317757009346,37%
+grupo com 2 a 4,"terço mais caro<br>mediana R$ 6,2 mi",24.324324324324326,24%
+grupo com 5 ou mais,"terço mais barato<br>mediana R$ 0,5 mi",0.2731595400039744,"0,27"
+grupo com 5 ou mais,"terço do meio<br>mediana R$ 1,9 mi",0.13432801562654048,"0,13"
+grupo com 5 ou mais,"terço mais caro<br>mediana R$ 6,2 mi",0.21267388460611414,"0,21"
+grupo com 5 ou mais,"terço mais barato<br>mediana R$ 0,5 mi",33.33333333333333,33%
+grupo com 5 ou mais,"terço do meio<br>mediana R$ 1,9 mi",36.231884057971016,36%
+grupo com 5 ou mais,"terço mais caro<br>mediana R$ 6,2 mi",33.6283185840708,34%

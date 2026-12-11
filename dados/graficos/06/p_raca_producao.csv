@@ -1,0 +1,21 @@
+serie,x,y,text,customdata
+série 1,27.3,Dirigentes e gerentes,"27,3%",1698
+série 1,31.7,Comunicação e jornalismo,"31,7%",2317
+série 1,33.1,Outros profissionais e técnicos,"33,1%",4075
+série 1,33.6,Artistas e roteiristas,"33,6%",1153
+série 1,34.3,Direção e produção artística,"34,3%",993
+série 1,38.7,Administrativo,"38,7%",3686
+série 1,39.1,Operação e manutenção,"39,1%",902
+série 1,39.6,"Técnicos de cinema, vídeo e som","39,6%",1846
+série 1,46.5,Técnicos de operação de TV,"46,5%",3222
+série 1,52.0,Atendimento e vendas,"52,0%",1598
+série 2,0.56,Dirigentes e gerentes,"R$ 0,56","[9348, 16610]"
+série 2,0.64,Comunicação e jornalismo,"R$ 0,64","[4959, 7736]"
+série 2,0.75,Outros profissionais e técnicos,"R$ 0,75","[4832, 6433]"
+série 2,0.6,Artistas e roteiristas,"R$ 0,60","[4850, 8148]"
+série 2,0.63,Direção e produção artística,"R$ 0,63","[5809, 9192]"
+série 2,0.76,Administrativo,"R$ 0,76","[2882, 3806]"
+série 2,0.75,Operação e manutenção,"R$ 0,75","[3912, 5211]"
+série 2,0.87,"Técnicos de cinema, vídeo e som","R$ 0,87","[4383, 5010]"
+série 2,0.68,Técnicos de operação de TV,"R$ 0,68","[4156, 6072]"
+série 2,0.87,Atendimento e vendas,"R$ 0,87","[2502, 2865]"

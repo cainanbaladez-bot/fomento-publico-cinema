@@ -1,0 +1,53 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>O fomento, por perguntas</title></head><body><style>
+:root{--bg:#fbfbf9;--fg:#1d1f1c;--muted:#6b6e68;--line:#e4e4df;--soft:#f2f2ee;--accent:#6B0057;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+color-scheme:light;--serif:Charter,"Bitstream Charter","Iowan Old Style",Georgia,serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 var(--serif)}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:3px}a:hover{color:var(--accent);text-decoration-color:currentColor}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1080px;margin:auto;padding:12px 24px;display:flex;gap:22px;align-items:center;font:14px/1.4 var(--sans)}
+.bar .brand{font-weight:600;text-decoration:none;margin-right:auto}.bar a{text-decoration:none;color:var(--muted)}.bar a:hover,.bar a.on{color:var(--fg)}
+.wrap{max-width:1080px;margin:auto;padding:56px 24px 96px}
+.kicker{font:600 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font:600 clamp(30px,4.2vw,44px)/1.15 var(--sans);letter-spacing:-.02em;margin:12px 0 18px;max-width:28ch;text-wrap:balance}
+.lead{font-size:21px;line-height:1.55;color:var(--muted);max-width:40em;margin:0}
+.meta{font:13px/1.5 var(--sans);color:var(--muted);margin-top:18px}
+.doc{display:grid;grid-template-columns:minmax(0,680px) 220px;gap:72px;margin-top:48px;border-top:1px solid var(--line);padding-top:40px}
+.prose p{margin:0 0 1.15em}.prose h2{font:600 23px/1.3 var(--sans);letter-spacing:-.01em;margin:2.2em 0 .7em;text-wrap:balance}
+.prose h2:first-child{margin-top:0}.prose h3{font:600 18px/1.4 var(--sans);margin:1.8em 0 .5em}
+.prose hr{border:0;border-top:1px solid var(--line);margin:2.5em 0}.prose ul{padding-left:1.2em}.prose li{margin:.3em 0}
+.prose code{font:.82em ui-monospace,Consolas,monospace;background:var(--soft);padding:.1em .35em;border-radius:4px}
+.tbl{margin:1.8em 0 1.2em}
+table{border-collapse:collapse;width:100%;font:13.5px/1.4 var(--sans);font-variant-numeric:tabular-nums;table-layout:auto}
+th{font-weight:600;text-align:left;color:var(--muted);font-size:11.5px;line-height:1.3;letter-spacing:.01em;padding:0 8px 9px 0;border-bottom:1.5px solid var(--fg);vertical-align:bottom;hyphens:auto}
+td{padding:9px 8px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;color:var(--fg)}td:first-child:not(:only-child){white-space:nowrap}tbody tr:hover td{background:var(--soft)}
+th:last-child,td:last-child{padding-right:0}
+td.n{text-align:right;white-space:nowrap}th.n{text-align:right}
+.tbl+.fig{margin-top:.4em;border-top:0;padding-top:0}
+@media(max-width:600px){.tbl thead{display:none}.tbl table,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}
+.tbl tr{border-bottom:1.5px solid var(--line);padding:8px 0}.tbl td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:12px;text-align:right}
+.tbl td:first-child{font-size:14.5px;padding-bottom:6px;text-align:left}.tbl td:first-child::before{content:none}
+.tbl td::before{content:attr(data-l);color:var(--muted);font-weight:400;text-align:left}}
+.toc{position:sticky;top:76px;align-self:start;font:13.5px/1.45 var(--sans)}
+.toc b{display:block;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;font-weight:600}
+.toc a{display:block;text-decoration:none;color:var(--muted);padding:5px 0 5px 12px;border-left:1px solid var(--line)}
+.toc a:hover{color:var(--fg);border-left-color:var(--fg)}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:64px;border-top:1px solid var(--line);padding-top:24px;font:15px/1.4 var(--sans)}
+.pager a{text-decoration:none;display:block}.pager span{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}.pager .nx{text-align:right}
+.list{margin-top:48px;border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:56px minmax(0,1fr) 120px;gap:24px;padding:28px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.item .no{font:600 15px/1.6 var(--sans);color:var(--muted)}.item h2{font:600 21px/1.3 var(--sans);margin:4px 0 8px;letter-spacing:-.01em}
+.item p{margin:0;color:var(--muted);font-size:16.5px;line-height:1.55;max-width:44em}.item .side{font:13px/1.6 var(--sans);color:var(--muted);text-align:right}
+.item:hover h2{color:var(--accent)}
+.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;font:14px/1.4 var(--sans)}
+footer{max-width:1080px;margin:auto;padding:24px;border-top:1px solid var(--line);font:13px/1.6 var(--sans);color:var(--muted)}
+.fig{margin:2.4em 0 2.6em;padding:18px 0 0;border-top:1px solid var(--line)}
+.fig .ft{font:600 15px/1.4 var(--sans);margin:0 0 6px}.fig .plot{width:100%;min-height:340px}
+.fig img{width:100%;height:auto;display:block}
+.fig .fc{font:13px/1.55 var(--sans);color:var(--muted);margin-top:8px}
+@media(max-width:900px){.doc{grid-template-columns:minmax(0,1fr);gap:0}.toc{display:none}.item{grid-template-columns:36px 1fr}.item .side{display:none}}
+@media(max-width:600px){body{font-size:17px}.wrap{padding:36px 16px 72px}.bar .in{padding:10px 16px;gap:14px}.bar .hide-m{display:none}.lead{font-size:19px}.pager{grid-template-columns:1fr}.pager .nx{text-align:left}}
+@media print{.bar,.toc,.pager{display:none}body{background:#fff;color:#000}.doc{display:block;border:0}}
+:root{color-scheme:light}.wrap,.bar .in,footer{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}.bar{top:env(safe-area-inset-top,0px)}[data-sem-link]{pointer-events:none;opacity:.45}</style><nav class="bar"><div class="in"><span class="brand">O fomento, por perguntas</span><a href="https://riabr-dados.github.io/riab/mural/">Mural do RIDAB</a><a href="https://github.com/cainanbaladez-bot/fomento-publico-cinema">Dados e scripts</a></div></nav><main class="wrap"><div class="kicker">Estudos sobre o fomento público ao cinema brasileiro</div><h1>O fomento, por perguntas</h1><p class="lead">Estudos sobre o FSA e a renúncia fiscal no cinema brasileiro, feitos com os dados abertos do RIDAB. Cada estudo responde a uma pergunta e declara o seu recorte.</p><div class="list"><a class="item" href="01-premissas-e-metodo/"><div class="no">01</div><div><h2>Premissas e método</h2><p>Existem dados para saber o que o fomento produz? Existem, e são mais detalhados do que os de quase qualquer país. Este texto explica o que medi, como medi e o que fica de fora, e serve de base para os outros estudos da série.</p></div><div class="side">Método</div></a><a class="item" href="02-quem-escolhe-melhor/"><div class="no">02</div><div><h2>Avaliação dos critérios de seleção do FSA: o que funciona para que tipo de filme (2014–2023)</h2><p>Bilheteria ou festival, distribuidora ou produtora, nota automática ou leitura de roteiro. Testei os modelos de seleção que o FSA usou em dez anos para saber o que funciona, e para quê.</p></div><div class="side">Editais</div></a><a class="item" href="03-quem-financia-o-risco/"><div class="no">03</div><div><h2>Quem financia o risco e quem fica com o lucro do cinema nacional? (2014–2023)</h2><p>O FSA e a renúncia fiscal financiam o mesmo cinema com lógicas opostas. Um corre o risco de descobrir o que funciona. O outro financia a continuação do que já deu certo e fica com a renda.</p></div><div class="side">Renúncia fiscal</div></a><a class="item" href="05-sustentabilidade-das-produtoras/"><div class="no">05</div><div><h2>Sustentabilidade das produtoras e capacidade de financiamento do FSA (2014–2023)</h2><p>O setor reclama que o fomento é concentrado em poucas empresas, e é verdade. Os dados mostram que ele também é disperso em centenas de empresas com valores muito baixos, e isso também é verdade. Este texto discute como alocar esse dinheiro para que as produtoras consigam existir, quantas cabem no FSA e um caminho para que elas cresçam.</p></div><div class="side">Sustentabilidade</div></a><a class="item" href="06-raca-no-audiovisual/"><div class="no">06</div><div><h2>O que a política afirmativa mudou no cinema, e até onde ela chega?</h2><p>A política afirmativa nos editais do FSA aumentou a presença de pessoas negras na direção dos projetos contratados. Fora do edital, no emprego do setor, a distância para o resto da economia não diminuiu em quinze anos. Este texto mostra as duas coisas e o que dá para fazer com elas.</p></div><div class="side">Raça</div></a><a class="item" href="04-perfis-das-produtoras/"><div class="no">Anexo</div><div><h2>Anexo · Perfis das produtoras de cinema (1996–2024)</h2><p>Descrição dos 706 grupos econômicos que o fomento público financiou entre 1996 e 2024, classificados pelo que a carteira de cada um fez em sala no Brasil e na circulação internacional. Anexo do texto sobre a sustentabilidade das produtoras, que usa esta classificação, assim como o texto sobre o risco.</p></div><div class="side">Anexo do 05</div></a></div></main><footer>Cainan Baladez · dezembro de 2026 · dados e scripts em <a href="https://github.com/cainanbaladez-bot/fomento-publico-cinema">github.com/cainanbaladez-bot/fomento-publico-cinema</a> · feito com os dados do <a href="https://riabr-dados.github.io/riab/">RIDAB</a></footer></body></html>

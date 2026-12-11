@@ -1,0 +1,244 @@
+{
+ "periodos": [
+  {
+   "periodo": "2012-2015",
+   "amostra": 4193,
+   "ocupados_estimados": 126329.80747891124,
+   "pct_negros": 35.0248979068257,
+   "formal_negros": 76.43473254611038,
+   "carteira_negros": 75.35265560113243,
+   "conta_propria_sem_cnpj_negros": 11.020005101346172,
+   "conta_propria_com_cnpj_negros": 0.2209910129745581,
+   "renda_mediana_negros": 1200.0,
+   "renda_media_negros": 1651.2135991161176,
+   "formal_brancos": 69.05999447342161,
+   "carteira_brancos": 66.7473786001204,
+   "conta_propria_sem_cnpj_brancos": 20.003243051940554,
+   "conta_propria_com_cnpj_brancos": 1.4477511550240643,
+   "renda_mediana_brancos": 2000.0,
+   "renda_media_brancos": 3331.8116837647117,
+   "razao_renda_media": 0.4955903141711668,
+   "pct_negros_ic": [
+    32.11204021187515,
+    37.85649797989147
+   ],
+   "razao_renda_ic": [
+    0.43335081483333127,
+    0.5704954190834662
+   ],
+   "formal_negros_ic": [
+    73.07335740563212,
+    79.83991302594363
+   ],
+   "formal_brancos_ic": [
+    65.14775490202761,
+    72.4920331387719
+   ]
+  },
+  {
+   "periodo": "2016-2019",
+   "amostra": 3950,
+   "ocupados_estimados": 122697.75497381875,
+   "pct_negros": 38.38767226085687,
+   "formal_negros": 80.23778040333733,
+   "carteira_negros": 70.71159496497727,
+   "conta_propria_sem_cnpj_negros": 6.886553893278621,
+   "conta_propria_com_cnpj_negros": 8.443116725076717,
+   "renda_mediana_negros": 1700.0,
+   "renda_media_negros": 2519.905798403317,
+   "formal_brancos": 80.23513870634984,
+   "carteira_brancos": 63.48219231331949,
+   "conta_propria_sem_cnpj_brancos": 6.631747947608423,
+   "conta_propria_com_cnpj_brancos": 16.132528058524418,
+   "renda_mediana_brancos": 2500.0,
+   "renda_media_brancos": 5088.367609684617,
+   "razao_renda_media": 0.495228723963893,
+   "pct_negros_ic": [
+    35.445497190162435,
+    41.57467914132481
+   ],
+   "razao_renda_ic": [
+    0.41611335149025264,
+    0.5785322195287151
+   ],
+   "formal_negros_ic": [
+    76.79124423186252,
+    83.81108326630874
+   ],
+   "formal_brancos_ic": [
+    77.32547519989612,
+    83.13566762279154
+   ]
+  },
+  {
+   "periodo": "2020-2022",
+   "amostra": 1820,
+   "ocupados_estimados": 104314.03995602,
+   "pct_negros": 36.79907818312303,
+   "formal_negros": 78.06994160110182,
+   "carteira_negros": 67.03898377370959,
+   "conta_propria_sem_cnpj_negros": 5.724674401741992,
+   "conta_propria_com_cnpj_negros": 9.692162213028116,
+   "renda_mediana_negros": 2000.0,
+   "renda_media_negros": 3812.6010851483,
+   "formal_brancos": 79.52059403924116,
+   "carteira_brancos": 61.73109618233437,
+   "conta_propria_sem_cnpj_brancos": 4.736184189376711,
+   "conta_propria_com_cnpj_brancos": 16.71011534297166,
+   "renda_mediana_brancos": 3500.0,
+   "renda_media_brancos": 6430.163303599119,
+   "razao_renda_media": 0.5929244569907415,
+   "pct_negros_ic": [
+    31.808390222287073,
+    41.808770466365736
+   ],
+   "razao_renda_ic": [
+    0.4051125577670296,
+    0.9053399863932827
+   ],
+   "formal_negros_ic": [
+    72.57370456594451,
+    82.82549959567123
+   ],
+   "formal_brancos_ic": [
+    74.76725761199744,
+    84.12811999544707
+   ]
+  },
+  {
+   "periodo": "2023-2025",
+   "amostra": 2287,
+   "ocupados_estimados": 120526.73119268748,
+   "pct_negros": 39.415193518423195,
+   "formal_negros": 76.56145725391569,
+   "carteira_negros": 66.86238697651255,
+   "conta_propria_sem_cnpj_negros": 6.5768674457509695,
+   "conta_propria_com_cnpj_negros": 8.032306835063894,
+   "renda_mediana_negros": 2700.0,
+   "renda_media_negros": 3613.230354465858,
+   "formal_brancos": 73.36772295406507,
+   "carteira_brancos": 51.442860425463024,
+   "conta_propria_sem_cnpj_brancos": 5.728175836891399,
+   "conta_propria_com_cnpj_brancos": 21.045420288612856,
+   "renda_mediana_brancos": 4800.0,
+   "renda_media_brancos": 7424.73588822504,
+   "razao_renda_media": 0.48664766112369257,
+   "pct_negros_ic": [
+    34.916495672792664,
+    44.25847326351647
+   ],
+   "razao_renda_ic": [
+    0.4081630972347285,
+    0.5794443447007337
+   ],
+   "formal_negros_ic": [
+    71.6459429887365,
+    80.98106405745862
+   ],
+   "formal_brancos_ic": [
+    69.04586787560388,
+    77.08082733350801
+   ]
+  }
+ ],
+ "referencia": [
+  {
+   "ano": 2012,
+   "pct_negros_populacao": 53.2,
+   "pct_negros_ocupados": 50.9,
+   "populacao_total": 197265784.8,
+   "ocupados_total": 89299483.0
+  },
+  {
+   "ano": 2013,
+   "pct_negros_populacao": 53.9,
+   "pct_negros_ocupados": 51.6,
+   "populacao_total": 198854385.1,
+   "ocupados_total": 90595112.3
+  },
+  {
+   "ano": 2014,
+   "pct_negros_populacao": 54.1,
+   "pct_negros_ocupados": 52.2,
+   "populacao_total": 200246764.0,
+   "ocupados_total": 91619193.3
+  },
+  {
+   "ano": 2015,
+   "pct_negros_populacao": 54.4,
+   "pct_negros_ocupados": 52.4,
+   "populacao_total": 201615015.5,
+   "ocupados_total": 91393224.0
+  },
+  {
+   "ano": 2016,
+   "pct_negros_populacao": 55.0,
+   "pct_negros_ocupados": 52.5,
+   "populacao_total": 203189529.4,
+   "ocupados_total": 89472168.0
+  },
+  {
+   "ano": 2017,
+   "pct_negros_populacao": 55.8,
+   "pct_negros_ocupados": 53.2,
+   "populacao_total": 204501856.6,
+   "ocupados_total": 89561609.9
+  },
+  {
+   "ano": 2018,
+   "pct_negros_populacao": 56.2,
+   "pct_negros_ocupados": 53.9,
+   "populacao_total": 205756778.8,
+   "ocupados_total": 90911562.6
+  },
+  {
+   "ano": 2019,
+   "pct_negros_populacao": 56.7,
+   "pct_negros_ocupados": 54.3,
+   "populacao_total": 206934700.4,
+   "ocupados_total": 92734227.3
+  },
+  {
+   "ano": 2020,
+   "pct_negros_populacao": 56.0,
+   "pct_negros_ocupados": 53.2,
+   "populacao_total": 208032861.4,
+   "ocupados_total": 85417299.1
+  },
+  {
+   "ano": 2021,
+   "pct_negros_populacao": 55.5,
+   "pct_negros_ocupados": 53.6,
+   "populacao_total": 209082205.7,
+   "ocupados_total": 89597734.7
+  },
+  {
+   "ano": 2022,
+   "pct_negros_populacao": 55.8,
+   "pct_negros_ocupados": 54.3,
+   "populacao_total": 210103677.2,
+   "ocupados_total": 96208870.9
+  },
+  {
+   "ano": 2023,
+   "pct_negros_populacao": 56.1,
+   "pct_negros_ocupados": 54.6,
+   "populacao_total": 211065290.3,
+   "ocupados_total": 97490919.7
+  },
+  {
+   "ano": 2024,
+   "pct_negros_populacao": 56.6,
+   "pct_negros_ocupados": 55.3,
+   "populacao_total": 211971203.1,
+   "ocupados_total": 100255329.1
+  },
+  {
+   "ano": 2025,
+   "pct_negros_populacao": 56.5,
+   "pct_negros_ocupados": 55.5,
+   "populacao_total": 212808073.1,
+   "ocupados_total": 102056095.1
+  }
+ ]
+}
